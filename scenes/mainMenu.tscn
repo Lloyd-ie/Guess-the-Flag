@@ -1,12 +1,27 @@
 [gd_scene format=3 uid="uid://praaocryv37e"]
 
+[ext_resource type="Texture2D" uid="uid://bnwnlsw8cah74" path="res://assets/background/atlas_bg.png" id="1_3d1i7"]
 [ext_resource type="FontFile" uid="uid://df5amkgt5060e" path="res://font/Atarian/SF Atarian System Extended Bold.ttf" id="1_qkhwq"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_il181"]
+texture = ExtResource("1_3d1i7")
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_71q7p"]
 corner_radius_top_left = 16
 corner_radius_top_right = 16
 corner_radius_bottom_right = 16
 corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_48ign"]
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0, 0, 0, 0.6313726)
+shadow_size = 5
+shadow_offset = Vector2(0, 3)
 
 [node name="MainMenu" type="Control" unique_id=354305816]
 layout_mode = 3
@@ -15,6 +30,15 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="Background" type="Panel" parent="." unique_id=1839745681]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_il181")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2068956244]
 layout_mode = 1
@@ -38,6 +62,7 @@ size_flags_vertical = 3
 theme_override_fonts/font = ExtResource("1_qkhwq")
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_71q7p")
+theme_override_styles/hover = SubResource("StyleBoxFlat_48ign")
 text = "Start Game"
 
 [node name="Options" type="Button" parent="VBoxContainer" unique_id=703696645]
@@ -46,6 +71,7 @@ size_flags_vertical = 3
 theme_override_fonts/font = ExtResource("1_qkhwq")
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_71q7p")
+theme_override_styles/hover = SubResource("StyleBoxFlat_48ign")
 text = "Options"
 
 [node name="Exit" type="Button" parent="VBoxContainer" unique_id=1297703281]
@@ -54,4 +80,5 @@ size_flags_vertical = 3
 theme_override_fonts/font = ExtResource("1_qkhwq")
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_71q7p")
+theme_override_styles/hover = SubResource("StyleBoxFlat_48ign")
 text = "Exit Game"
