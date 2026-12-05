@@ -1,5 +1,13 @@
 [gd_scene format=3 uid="uid://praaocryv37e"]
 
+[ext_resource type="FontFile" uid="uid://df5amkgt5060e" path="res://font/Atarian/SF Atarian System Extended Bold.ttf" id="1_qkhwq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_71q7p"]
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
 [node name="MainMenu" type="Control" unique_id=354305816]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +15,43 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2068956244]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -157.0
+offset_top = 61.0
+offset_right = 158.0
+offset_bottom = 246.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Start" type="Button" parent="VBoxContainer" unique_id=1659546834]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("1_qkhwq")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_71q7p")
+text = "Start Game"
+
+[node name="Options" type="Button" parent="VBoxContainer" unique_id=703696645]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("1_qkhwq")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_71q7p")
+text = "Options"
+
+[node name="Exit" type="Button" parent="VBoxContainer" unique_id=1297703281]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("1_qkhwq")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_71q7p")
+text = "Exit Game"
