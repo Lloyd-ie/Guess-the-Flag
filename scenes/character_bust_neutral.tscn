@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://inc1j7v7278b"]
+
+[ext_resource type="Texture2D" uid="uid://dbnv6n0xdutfv" path="res://assets/character/student_bust_neutral.png" id="1_dxaee"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_53wfr"]
+atlas = ExtResource("1_dxaee")
+region = Rect2(1, 2, 258, 513)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_05geu"]
+atlas = ExtResource("1_dxaee")
+region = Rect2(259, 2, 258, 513)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kwobj"]
+atlas = ExtResource("1_dxaee")
+region = Rect2(517, 2, 258, 513)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yslgd"]
+atlas = ExtResource("1_dxaee")
+region = Rect2(775, 2, 258, 513)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o03uo"]
+atlas = ExtResource("1_dxaee")
+region = Rect2(1033, 2, 258, 513)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3m77i"]
+atlas = ExtResource("1_dxaee")
+region = Rect2(1291, 2, 258, 513)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dyegh"]
+atlas = ExtResource("1_dxaee")
+region = Rect2(1549, 2, 258, 513)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3nfg1"]
+atlas = ExtResource("1_dxaee")
+region = Rect2(1807, 2, 258, 513)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tv5mj"]
+atlas = ExtResource("1_dxaee")
+region = Rect2(2065, 2, 258, 513)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ynqyi"]
+atlas = ExtResource("1_dxaee")
+region = Rect2(2323, 2, 258, 513)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_il181"]
+animations = [{
+"frames": [{
+"duration": 1.4,
+"texture": SubResource("AtlasTexture_53wfr")
+}, {
+"duration": 1.4,
+"texture": SubResource("AtlasTexture_05geu")
+}, {
+"duration": 1.4,
+"texture": SubResource("AtlasTexture_kwobj")
+}, {
+"duration": 1.4,
+"texture": SubResource("AtlasTexture_yslgd")
+}, {
+"duration": 1.4,
+"texture": SubResource("AtlasTexture_o03uo")
+}, {
+"duration": 1.4,
+"texture": SubResource("AtlasTexture_3m77i")
+}, {
+"duration": 1.4,
+"texture": SubResource("AtlasTexture_dyegh")
+}, {
+"duration": 1.4,
+"texture": SubResource("AtlasTexture_3nfg1")
+}, {
+"duration": 1.4,
+"texture": SubResource("AtlasTexture_tv5mj")
+}, {
+"duration": 1.4,
+"texture": SubResource("AtlasTexture_ynqyi")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1135849975]
+position = Vector2(112, 92)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=516275337]
+position = Vector2(503, 350.75)
+scale = Vector2(0.7209302, 0.6150097)
+sprite_frames = SubResource("SpriteFrames_il181")
+frame_progress = 0.4245951
