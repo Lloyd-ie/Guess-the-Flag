@@ -225,4 +225,4 @@ position = Vector2(1, -190.00002)
 scale = Vector2(0.74479157, 0.7253521)
 sprite_frames = SubResource("SpriteFrames_dkjbp")
 animation = &"new_animation"
-frame_progress = 0.12295795
+frame_progress = 0.7197858
